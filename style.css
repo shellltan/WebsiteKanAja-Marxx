@@ -1,0 +1,42 @@
+body {
+    font-family: 'Poppins', sans-serif;
+    background: url('https://images.unsplash.com/photo-1522383225653-ed111181a951') no-repeat center/cover;
+    color: #fff;
+}
+
+.overlay {
+    background: rgba(0,0,0,0.6);
+    min-height: 100vh;
+}
+
+.navbar {
+    background: rgba(255,255,255,0.15);
+    backdrop-filter: blur(10px);
+}
+
+.nav-link, .navbar-brand {
+    color: #fff !important;
+}
+
+.hero {
+    padding-top: 120px;
+    padding-bottom: 60px;
+}
+
+.card {
+    background: rgba(255,255,255,0.15);
+    border: none;
+    border-radius: 15px;
+    color: #fff;
+    transition: transform .3s;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+}
+
+.card img {
+    height: 200px;
+    object-fit: cover;
+    border-radius: 15px 15px 0 0;
+}
